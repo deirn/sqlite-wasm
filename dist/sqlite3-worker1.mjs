@@ -30,7 +30,7 @@
 **
 ** SQLITE_VERSION "3.53.0"
 ** SQLITE_VERSION_NUMBER 3053000
-** SQLITE_SOURCE_ID "2026-04-09 11:41:38 4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977f20b"
+** SQLITE_SOURCE_ID "2026-04-09 11:41:38 4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977alt1"
 **
 ** Emscripten SDK: 5.0.6
 */
@@ -3597,10 +3597,10 @@ async function sqlite3InitModule(moduleArg = {}) {
 			sqlite3.version = {
 				"libVersion": "3.53.0",
 				"libVersionNumber": 3053e3,
-				"sourceId": "2026-04-09 11:41:38 4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977f20b",
+				"sourceId": "2026-04-09 11:41:38 4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977alt1",
 				"downloadVersion": 353e4,
 				"scm": {
-					"sha3-256": "4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977f20b",
+					"sha3-256": "4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977alt1",
 					"branch": "trunk",
 					"tags": "release major-release version-3.53.0",
 					"datetime": "2026-04-09T11:41:38.498Z"
